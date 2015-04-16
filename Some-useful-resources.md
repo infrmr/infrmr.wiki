@@ -1,6 +1,6 @@
 Welcome to Infrmr- the open-source, news project.
 
-![](http://i.imgur.com/eEv3GI9.png)
+![](http://i3.kym-cdn.com/entries/icons/original/000/011/656/sophiscated_cat.PNG)
 
 This wiki is the main source of documentation for developers working with (or contributing to). 
 
